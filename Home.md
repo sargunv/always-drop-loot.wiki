@@ -14,12 +14,12 @@ Since MC 1.17.1, the mod config screen has been replaced with gamerules in order
 
 If you have cheats disabled in your world, you can temporarily get cheat permissions to edit gamerules by opening your world to LAN.
 
-### Always drop XP:
+### Always drop XP
 
 * `/gamerule always-drop-loot:alwaysDropXp true`: mobs will always drop XP regardless of how they died. (default)
 * `/gamerule always-drop-loot:alwaysDropXp false`: vanilla behavior; mobs will only drop XP if killed by a player.
 
-### Loot drop mode:
+### Loot drop mode
 
 * `/gamerule always-drop-loot:lootDropMode ALWAYS_AS_PLAYER`: the killed_by_player loot condition always passes, regardless of whether the mob was killed by a player. (default)
 * `/gamerule always-drop-loot:lootDropMode NEVER_AS_PLAYER`: the killed_by_player loot condition always fails, regardless of whether the mob was killed by a player.
