@@ -2,6 +2,8 @@
 
 In vanilla, mobs only drop experience and/or rare loot when killed by a player, not when killed by their environment. With this mod, mobs will always drop experience orbs and loot, regardless of cause of death. This is useful for people who like to build passive mob farms and such.
 
+![GIF](https://user-images.githubusercontent.com/1320357/140258281-45d88cc5-c0a4-413b-aeff-90dc132f15c5.gif)
+
 ## Installation
 
 Requires Fabric Loader and Fabric API.
