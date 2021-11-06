@@ -16,12 +16,23 @@ If you have cheats disabled in your world, you can temporarily get cheat permiss
 
 ### Always drop XP
 
+Control whether all mobs drop XP when killed, regardless of whether a *player* killed them.
+
 * `/gamerule always-drop-loot:alwaysDropXp true`: mobs will always drop XP regardless of how they died. (default)
-* `/gamerule always-drop-loot:alwaysDropXp false`: vanilla behavior; mobs will only drop XP if killed by a player.
+* `/gamerule always-drop-loot:alwaysDropXp false`: vanilla behavior; mobs will drop XP iff killed by a player.
+
+### Passive XP modifier
+
+Control the amount of XP dropped when mobs are *not* killed by a player. Only applies when `always-drop-loot:alwaysDropXp` is true. The value set in this gamerule is multiplied by the mob's natural XP drop value, and the result is rounded to the nearest integer.
+
+* `gamerule always-drop-loot:passiveXpModifier 1.0`: mobs will drop the same amount of XP regardless of how they died (default)
+* `gamerule always-drop-loot:passiveXpModifier 0.5`: mobs will drop half the normal XP when not killed by a player.
 
 ### Loot drop mode
 
-* `/gamerule always-drop-loot:lootDropMode ALWAYS_AS_PLAYER`: the killed_by_player loot condition always passes, regardless of whether the mob was killed by a player. (default)
-* `/gamerule always-drop-loot:lootDropMode NEVER_AS_PLAYER`: the killed_by_player loot condition always fails, regardless of whether the mob was killed by a player.
-* `/gamerule always-drop-loot:lootDropMode VANILLA`: vanilla behavior; the killed_by_player loot condition passes if the mob was killed by a player.
-* `/gamerule always-drop-loot:lootDropMode VANILLA_INVERSE`: opposite of vanilla behavior; the killed_by_player loot condition passes if the mob was NOT killed by a player.
+Control whether the `killed_by_player` loot condition always passes, regardless of whether the entity was killed by a player.
+
+* `/gamerule always-drop-loot:lootDropMode ALWAYS_AS_PLAYER`: the killed_by_player loot condition always passes (default)
+* `/gamerule always-drop-loot:lootDropMode NEVER_AS_PLAYER`: the killed_by_player loot condition always fails
+* `/gamerule always-drop-loot:lootDropMode VANILLA`: vanilla behavior; the killed_by_player loot condition passes iff the mob was killed by a player.
+* `/gamerule always-drop-loot:lootDropMode VANILLA_INVERSE`: the killed_by_player loot condition passes iff the mob was NOT killed by a player.
